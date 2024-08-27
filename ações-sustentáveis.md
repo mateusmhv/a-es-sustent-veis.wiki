@@ -21,4 +21,10 @@ Além do programa de recompensas, o site pode oferecer uma ferramenta chamada Ca
 Emissões de Carbono: Estimativas de quanto CO₂ cada pessoa emite com base em seu estilo de vida (uso de transporte, consumo de energia, hábitos alimentares, etc.).
 Consumo de Recursos: Medidas de quanto cada cidadão consome em termos de água, eletricidade, e outros recursos naturais.
 Sugestões de Melhoria: A calculadora pode fornecer dicas personalizadas de como reduzir o impacto ambiental, como melhorar a eficiência energética da casa, diminuir o uso de plásticos descartáveis, ou adotar uma dieta mais sustentável.
-Essa ferramenta ajuda a conscientizar os cidadãos sobre o impacto de suas ações e fornece orientações práticas para que possam melhorar, o que contribui para o engajamento contínuo em práticas
+Essa ferramenta ajuda a conscientizar os cidadãos sobre o impacto de suas ações e fornece orientações práticas para que possam melhorar, o que contribui para o engajamento contínuo em práticas.
+
+| ID  | Descrição | Entrada | Saída|
+| ------------- | ------------- | ------------- | ------------- |
+| FR-01  | cadastro de ações sustentaveis  | nome, email, senha| vital |
+| Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+
