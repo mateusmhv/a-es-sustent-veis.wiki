@@ -25,6 +25,9 @@ Essa ferramenta ajuda a conscientizar os cidadãos sobre o impacto de suas açõ
 
 | ID  | Descrição | Entrada | Saída|
 | ------------- | ------------- | ------------- | ------------- |
-| FR-01  | cadastro de ações sustentaveis  | nome, email, senha| vital |
-| Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+| FR-01  | cadastro de ações sustentaveis  | nome, email, senha| conta de usuário criada |
+
+Criar uma tabela com os requisitos Não FUNCIONAIS do sistema, utilize o exemplo abaixo como sabe.
+
+
 
