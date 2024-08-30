@@ -30,6 +30,6 @@ Essa ferramenta ajuda a conscientizar os cidadãos sobre o impacto de suas açõ
 Criar uma tabela com os requisitos Não FUNCIONAIS do sistema, utilize o exemplo abaixo como sabe.
 
 
-| First Header  | Second Header |
+| Tipo| Descrição |
 | ------------- | ------------- |
 | Content Cell  | Content Cell  |
